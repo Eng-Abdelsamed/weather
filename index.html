@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- start navbar -->
+    <nav
+      class="my-nav navbar navbar-expand-lg navbar-dark text-white"
+      id="navbarNav"
+    >
+      <div class="container">
+        <a class="d-flex flex-wrap align-items-center navbar-brand" href="#">
+          <div class="my-img">
+            <img class="w-100" src="./images/logo.png" alt="logo photo" />
+          </div>
+          <div class="ms-2 d-block">
+            <span class="fw-bold">Weather</span>
+            <p>tagline goes here</p>
+          </div>
+        </a>
+
+        <div class="nav-links text-white">
+          <ul class="ms-auto d-flex flex-wrap navbar-nav">
+            <li class="mx-2 nav-link nav-item">
+              <a class="home px-4 py-1" href="#">Home</a>
+            </li>
+            <li class="mx-2 nav-link nav-item">
+              <a class="px-4 py-1" href="#">News</a>
+            </li>
+            <li class="mx-2 nav-link nav-item">
+              <a class="px-4 py-1" href="#">Live Cameras</a>
+            </li>
+            <li class="mx-2 nav-link nav-item">
+              <a class="px-4 py-1" href="#">Photos</a>
+            </li>
+            <li class="mx-2 nav-link nav-item">
+              <a class="px-4 py-1" href="#">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- end navbar -->
+
+    <!-- start main section -->
+    <main>
+      <header class="py-5 background">
+        <div class="find-location row text-center">
+          <form id="searchForm" class="col-12 d-flex justify-content-center">
+            <input
+              id="cityName"
+              class="input-1 p-3 text-white"
+              type="text"
+              placeholder="Find your location..."
+            />
+            <input type="submit" class="input-2" value="Find" />
+          </form>
+        </div>
+        <p id="statusMsg" class="text-center text-white mt-3"></p>
+      </header>
+
+      <div class="container all pt-5">
+        <div class="row d-flex">
+          <div class="main-card col-md-12 col-lg-4 mx-0 px-0">
+            <div class="head d-flex justify-content-between">
+              <span id="day1Name">Wednesday</span>
+              <span id="day1Date">5 November</span>
+            </div>
+
+            <div class="body">
+              <div class="city "><h3 class="fs-1 display-1 fw-bold" id="city"></h3></div>
+              <div class="deg"><h2 class="deg" id="day1-Temp"></h2></div>
+              <img
+                id="day1-Icon"
+                class="my-4 w-25 ms-2"
+                src="./images/cloud.png"
+                alt="cloud"
+              />
+              <p class="disc text-info" id="day1-desc"></p>
+              <div class="d-flex mt-3">
+                <div class="w-25 text-white">
+                  <img
+                    class="w-25"
+                    src="./images/umbrella.png"
+                    alt="umbrella"
+                  />
+                  20%
+                </div>
+                <div class="w-25 text-white">
+                  <img class="w-25" src="./images/air.png" alt="air" /> 18km/h
+                </div>
+                <div class="w-25 text-white">
+                  <img class="w-25 ms-3" src="./images/east.png" alt="east" />
+                  East
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="main-card card-2 col-md-12 col-lg-4 mx-0 px-0">
+            <div class="head"><span id="day2Name">Thursday</span></div>
+            <div class="body text-center">
+              <img
+                id="day2Icon"
+                class="mt-5 w-25"
+                src="./images/sun.png"
+                alt="icon"
+              />
+              <div class="mt-5 text-white">
+                <h3 id="day2-deg"></h3>
+                <h4 id="day2Night"></h4>
+                <h5 class="text-info" id="day2Desc"></h5>
+              </div>
+            </div>
+          </div>
+
+          <div class="main-card col-md-12 col-lg-4 mx-0 px-0">
+            <div class="head"><span id="day3Name">Friday</span></div>
+            <div class="body text-center">
+              <img
+                id="day3Icon"
+                class="mt-5 w-25"
+                src="./images/sun.png"
+                alt="icon"
+              />
+              <div class="mt-5 text-white">
+                <h3 id="day3Temp"></h3>
+                <h4 id="day3Night"></h4>
+                <h5 class="text-info" id="day3Desc"></h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- end main section -->
+
+    
+    <!-- start footer section -->
+    <footer class="pb-5">
+      <div class="py-5">
+        <div class="subs container d-flex flex-wrap">
+          <div class="sub">
+            <form>
+              <input
+                class="input-3 d-flex py-3 text-white"
+                type="text"
+                placeholder=" Enter your Email To Subscribe..."
+              />
+              <input type="submit" class="input-4" value="Subscribe" />
+            </form>
+          </div>
+
+          <div
+            class="text-white icons d-flex justify-content-between gap-3 mt-2"
+          >
+            <i class="icon fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-google-plus"></i>
+            <i class="fa-brands fa-square-pinterest"></i>
+          </div>
+        </div>
+        <p class="text-center text-secondary pt-5">© <span id="year"></span> Copyright 2014 Company name. Designed by Themezy. All rights reserved.</p>
+      </div>
+    </footer>
+    <!-- end footer style -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
